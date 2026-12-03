@@ -1,0 +1,10 @@
+vitaldb
+neurokit2
+wfdb
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+torch
